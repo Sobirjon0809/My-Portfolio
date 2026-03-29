@@ -1,0 +1,40 @@
+// ===================== toggle style switcher =================//
+const styleSwitcherToggle = document.querySelector('.style__switcher_toggler');
+styleSwitcherToggle.addEventListener('click', () => {
+    document.querySelector('.style__switcher').classList.toggle('open');
+})
+
+// hide style - switcher on scroll 
+window.addEventListener('scroll', () => {
+    if (document.querySelector('.style__switcher').classList.contains('open')) {
+        document.querySelector('.style__switcher').classList.remove('open');
+    }
+})
+
+// ===================== Theme color =================//
+const alternateStyle = document.querySelectorAll('.alternate__style')
+function serActiveStyle(color) {
+    alternateStyle.forEach((style) => {
+        if (color === style.getAttribute('title')) {
+            style.removeAtribute('disabled')
+        } else {
+            style.setAtribute('disabled', 'true')
+        }
+    })
+}
+
+// ===================== theme light and dark mode  =================//
+const dayNight = document.querySelector('.day__night');
+dayNight.addEventListener('click', () => {
+    dayNight.querySelector('i').classList.toggle('fa-sun');
+    dayNight.querySelector('i').classList.toggle('fa-moon')
+    document.body.classList.toggle('dark')
+})
+window.addEventListener('load', () => {
+    if (document.body.classList.contains('dark')) {
+        dayNight.querySelector('i').classList.add('fa-sun')
+    } else {
+        dayNight.querySelector('i').classList.add('fa-moon')
+
+    }
+})
