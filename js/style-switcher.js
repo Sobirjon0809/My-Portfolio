@@ -13,16 +13,15 @@ window.addEventListener('scroll', () => {
 
 // ===================== Theme color =================//
 const alternateStyle = document.querySelectorAll('.alternate__style')
-function serActiveStyle(color) {
+function setActiveStyle(color) {
     alternateStyle.forEach((style) => {
         if (color === style.getAttribute('title')) {
-            style.removeAtribute('disabled')
+            style.removeAttribute('disabled')
         } else {
-            style.setAtribute('disabled', 'true')
+            style.setAttribute('disabled', 'true')
         }
     })
 }
-
 // ===================== theme light and dark mode  =================//
 const dayNight = document.querySelector('.day__night');
 dayNight.addEventListener('click', () => {
