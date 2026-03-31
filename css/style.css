@@ -449,10 +449,9 @@ h3.my__profession {
     line-height: 40px;
 }
 
-.about .about__content .education,
-.about .about__content .experiemce {
-    flex: 0 0 50%;
-    max-width: 50%;
+.about .about__content .education {
+    flex: 0 0 100%;
+    max-width: 100%;
     margin-top: 30px;
 }
 
@@ -547,13 +546,6 @@ h3.my__profession {
     margin-bottom: 30px;
     flex: 0 0 33.33%;
     max-width: 33.33%;
-    /* 
-    fvdsdafgfhjkhdfddddddddddd
-    ddddddddddddddddddddddddddd
-    ddddddddddddddddddddddddddd
-    dddddddddddddddddddddddddd
-    dddddddddddddddddddddddddd
-    */
 }
 
 .service .service__item .service__item_inner {
